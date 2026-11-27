@@ -1,7 +1,7 @@
 # Mini proyecto Scala: cifrados César y XOR
 
 > **Programación Funcional y Reactiva** · Primer bimestre 2026
-> **Autor:** Bryan Sandia
+> **Autor:** Bryan Tacuri
 
 Este documento usa Markdown compatible con GitHub Wiki. El proyecto muestra cómo aplicar cifrados carácter por carácter, pasar una función como argumento y propagar errores con `Try`.
 
